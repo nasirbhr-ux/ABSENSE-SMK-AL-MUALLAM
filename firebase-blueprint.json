@@ -1,0 +1,71 @@
+{
+  "entities": {
+    "students": {
+      "title": "Students",
+      "description": "Master student records",
+      "properties": {
+        "nis": { "type": "string" },
+        "nama": { "type": "string" },
+        "kelas": { "type": "string" },
+        "namaWali": { "type": "string" },
+        "kontakWali": { "type": "string" }
+      }
+    },
+    "student_attendance": {
+      "title": "Student Attendance",
+      "description": "Student attendance logs",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "nis": { "type": "string" },
+        "nama": { "type": "string" },
+        "kelas": { "type": "string" },
+        "status": { "type": "string" },
+        "waktu": { "type": "string" }
+      }
+    },
+    "teachers": {
+      "title": "Teachers",
+      "description": "Teacher records",
+      "properties": {
+        "nip": { "type": "string" },
+        "nama": { "type": "string" },
+        "mataPelajaran": { "type": "string" }
+      }
+    },
+    "teacher_attendance": {
+      "title": "Teacher Attendance",
+      "description": "Teacher attendance logs",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "nip": { "type": "string" },
+        "nama": { "type": "string" },
+        "status": { "type": "string" },
+        "waktu": { "type": "string" }
+      }
+    },
+    "jadwal": {
+      "title": "Schedules",
+      "description": "Class schedules"
+    },
+    "branding": {
+      "title": "Branding",
+      "description": "App branding configuration"
+    },
+    "users": {
+      "title": "Users",
+      "description": "User accounts"
+    },
+    "nilai": {
+      "title": "Grades",
+      "description": "Student grades"
+    },
+    "gaji": {
+      "title": "Salaries",
+      "description": "Teacher salary records"
+    },
+    "app_config": {
+      "title": "App Config",
+      "description": "General application settings and sync documents"
+    }
+  }
+}
